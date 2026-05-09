@@ -1,0 +1,2 @@
+1. when moving backwards and then jumping, the player jumps forwards
+2. when moving sideways and then jumping, the player jumps forwards
